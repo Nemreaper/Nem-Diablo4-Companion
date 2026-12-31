@@ -1,0 +1,11 @@
+target/
+/dist/
+*.exe
+*.bak
+*.tmp.*
+*.corrupt
+*.corrupt.*
+.factory/
+.scratch/
+.DS_Store
+Thumbs.db
